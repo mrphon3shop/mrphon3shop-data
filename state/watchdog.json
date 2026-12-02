@@ -1,8 +1,8 @@
 {
   "active_node_runs": 0,
-  "checked_at": "2026-12-01T11:13:25Z",
+  "checked_at": "2026-12-02T09:02:08Z",
   "dispatched": true,
-  "heartbeat_age_seconds": 6234211,
+  "heartbeat_age_seconds": 6312734,
   "integrity": {
     "checked": [
       "state/lease.json",
@@ -13,5 +13,5 @@
   },
   "node_alive": false,
   "stale_devices_removed": 0,
-  "watchdog_run": "46634297629"
+  "watchdog_run": "46846911178"
 }
