@@ -1,14 +1,14 @@
 {
-  "seq": 1400,
-  "updated_at": "2026-12-24T20:51:13Z",
+  "seq": 1401,
+  "updated_at": "2026-12-24T21:16:36Z",
   "blobs": {
     "inventory": {
-      "sha256": "ac63fe51edb13ff29159284db864039f846b00d05772e7e8e5b6435274d74669",
+      "sha256": "64ac192e3a49df178bd65cc809fc839ae5068b1c3bd97f2f156c9feed7ba424c",
       "size": 1049,
       "kind": "data",
-      "updated_at": "2026-12-24T20:51:13Z",
-      "node_run": "51664717953",
-      "repo_rev": "eddf5e0"
+      "updated_at": "2026-12-24T21:16:36Z",
+      "node_run": "51668253842",
+      "repo_rev": "fcf351e"
     },
     "appdata-webapp": {
       "sha256": "b9f57bf737a78e53fd51f5fd9af7df61e4f4f93e5528a059f0ca6607aee2e1b6",
