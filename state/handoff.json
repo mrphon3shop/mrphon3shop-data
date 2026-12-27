@@ -1,7 +1,7 @@
 {
   "run_id": "52125423920",
   "node": "mrphon3shop-node",
-  "standby_seconds": 300,
+  "standby_seconds": 360,
   "ready": true,
-  "ts": "2026-12-27T14:56:22Z"
+  "ts": "2026-12-27T14:57:25Z"
 }
